@@ -1,4 +1,4 @@
-zeitstempel;leistung_kw;energie_kwh;tagestyp;;Hinweis: Reiner Datenexport - Zeile 1 = Spaltennamen, ab Zeile 2 je Viertelstunde ein Datensatz (zeitstempel = Beginn des Intervalls). Quelle: Blatt Lastprofil_Jahr.
+zeitstempel;Leistung [kw];Energie [kwh];Tagestyp;;Hinweis: Reiner Datenexport - Zeile 1 = Spaltennamen, ab Zeile 2 je Viertelstunde ein Datensatz (zeitstempel = Beginn des Intervalls). Quelle: Blatt Lastprofil_Jahr.
 2026-01-01 00:00:00;115,002;28,751;FT;;"Python: pd.read_excel(""Datei.xlsx"", sheet_name=""Lastgang_CSV"", usecols=""A:D"")"
 2026-01-01 00:15:00;109,224;27,306;FT;;
 2026-01-01 00:30:00;105,061;26,265;FT;;

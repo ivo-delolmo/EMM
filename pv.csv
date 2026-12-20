@@ -1,7 +1,7 @@
 # Renewables.ninja Solar photovoltaic power (PV) (Point API) - 50.938, 6.960 - Version: 1.4 (gsee f9b6961) - License: https://creativecommons.org/licenses/by-nc/4.0/ - Reference: https://doi.org/10.1016/j.energy.2016.08.060
 # Units: time in UTC, electricity in kW
 # {"units": {"time": "UTC", "electricity": "kW"}, "params": {"lat": "50.938361", "lon": "6.959974", "date_from": "2025-01-01", "date_to": "2025-12-31", "dataset": "merra2", "header": "true", "local_time": "false", "capacity": "1", "system_loss": "0.1", "tracking": "0", "tilt": "35", "azim": "180", "raw": "false"}}
-time,electricity
+time,electricity [kW]
 2025-01-01 00:00,0
 2025-01-01 01:00,0
 2025-01-01 02:00,0

@@ -1,7 +1,7 @@
 # Renewables.ninja Heating & cooling demand (Point API) - 50.938, 6.960 - Version: 1.0 - License: https://creativecommons.org/licenses/by-nc/4.0/ - Reference: https://doi.org/10.1038/s41560-023-01341-5
 # Units: time in UTC, total_demand in unknown, heating_demand in unknown, cooling_demand in unknown
 # {"units": {"time": "UTC", "total_demand": "unknown", "heating_demand": "unknown", "cooling_demand": "unknown"}, "params": {"lat": "50.938361", "lon": "6.959974", "date_from": "2025-01-01", "date_to": "2025-12-31", "dataset": "merra2", "header": "true", "local_time": "false", "heating_threshold": "14", "cooling_threshold": "20", "base_power": "0", "heating_power": "0.3", "cooling_power": "0", "smoothing": "0.5", "solar_gains": "0.012", "wind_chill": "-0.2", "humidity_discomfort": "0.05", "use_diurnal_profile": "true"}}
-time,total_demand,heating_demand,cooling_demand
+time,total_demand [kW],heating_demand [kW],cooling_demand [kW]
 2025-01-01 00:00,3.043,3.043,0
 2025-01-01 01:00,3.078,3.078,0
 2025-01-01 02:00,3.077,3.077,0
