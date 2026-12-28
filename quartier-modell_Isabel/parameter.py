@@ -42,7 +42,7 @@ lending_rate = 0.02            # Zinssatz, 2 %. PRÜFEN: stand bei euch schon al
 # ---------------------------------------------------------------------
 # --- Strom aus dem Netz: EINE der beiden Zeilen ausfüllen ---
 strompreis_konstant = FEHLT    # €/kWh, ein fester Preis für das ganze Jahr
-strompreis_datei    = FEHLT    # oder Dateiname, z. B. "dyn_pricing.csv"
+strompreis_datei    = "Großhandelspreise2025_Stunde.csv"    # oder Dateiname, z. B. "dyn_pricing.csv"
                                # Aufbau: Spalten "time,strompreis", 8760 Stunden, €/kWh, Dezimalpunkt
 
 emissionsfaktor_netz = FEHLT   # kg CO2 je kWh Netzstrom (Strommix)
